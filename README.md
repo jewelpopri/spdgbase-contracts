@@ -4,7 +4,7 @@
 
 # SPDGBASE – Base Network Expansion Layer
 
-SPDGBASE is the structured expansion layer of the SPDG ecosystem, deployed on Base Network.
+SPDGBASE is a separate token on Base. Ethereum SPDG is a different contract and asset. See the [Ethereum project site](https://spacedoges.com/) for Ethereum SPDG records.
 
 This repository contains the official smart contracts.
 
@@ -15,11 +15,11 @@ Base
 
 ---
 
-## Supply Structure
+## Historical allocation documentation
 
 Total Supply: 100,000,000,000 SPDGBASE  
 Reserve: 60,000,000,000 (Locked until Aug 21, 2027)  
-Presale Allocation: 20,000,000,000  
+Historical Presale Allocation: 20,000,000,000  
 DEX Liquidity: 5,000,000,000  
 Operations & Expansion: 15,000,000,000  
 
@@ -30,7 +30,7 @@ Operations & Expansion: 15,000,000,000
 Token Contract  
 0x8fAace17021f483f20071D43e22a6BecFCA42F9f  
 
-Presale Contract  
+Historical Presale Contract  
 0xa70743af9a3B5002AE73F0c548c46C2259BBb370  
 
 Reserve Lock  
@@ -47,3 +47,5 @@ Lock Contract
 ## Status
 
 Structure Phase – Capital Formation
+
+This repository documents the contracts and historical allocation. The documented contract is finalized and reported zero USDC raised and zero SPDGBASE sold in the December 23, 2026 Base check. This evidence does not establish a separate cancellation or refund history.
