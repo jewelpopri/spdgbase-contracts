@@ -48,7 +48,7 @@ Lock Contract
 
 ## Historical presale activity
 
-Both contracts were finalized as of [Base block 74,474,934](https://basescan.org/block/74474934). The figures below cover these two contracts only.
+Both direct-sale contracts were finalized as of [Base block 74,757,443](https://basescan.org/block/74757443). The V1 and V2 figures below cover those contracts only. The separate GemPad pool follows.
 
 **V1** recorded zero USDC raised and zero tokens sold. A [separate transfer of 5 USDC](https://basescan.org/tx/0x60015e1a2226cb76290bd4dd3422f43f227d84956c2dd01291c57b4252f881a5) did not count as a purchase. [Finalization](https://basescan.org/tx/0x75cf0a7b4cd937d252e00b9aa5b879ab5fc59f308a33eb37d0a199b795db05b2) transferred 5 USDC and 20 billion SPDGBASE out of the contract.
 
@@ -61,6 +61,19 @@ Both contracts were finalized as of [Base block 74,474,934](https://basescan.org
 | [Purchase 3](https://basescan.org/tx/0xc7624524663cc24fdd79cdcb7f84e56d25318ad0e81ce3dab096805a548c2a7a) | 9.5 | 19,000 |
 | [Purchase 4](https://basescan.org/tx/0xdf6fd618410b5cfd9dd52a6bf00783f181cdc16ca3f551df9fdeef6956dbc7a6) | 10.5 | 21,000 |
 
-[V2 finalization](https://basescan.org/tx/0x4416d5c5d1726012d47705c8cbf5cd24bcadae93f62537636bfa144c86b0c5ad) transferred 38 USDC and 19,999,924,000 unsold SPDGBASE to the treasury. The contract still held 76,000 SPDGBASE at the block above. The project owner describes the purchases as tests. Blockchain records alone cannot establish buyer identity, intent or off-chain refunds.
+[V2 finalization](https://basescan.org/tx/0x4416d5c5d1726012d47705c8cbf5cd24bcadae93f62537636bfa144c86b0c5ad) transferred 38 USDC and 19,999,924,000 unsold SPDGBASE to the treasury. The contract held 76,000 SPDGBASE at the [earlier balance check](https://basescan.org/block/74474934). The project owner describes the purchases as tests. Blockchain records alone cannot establish buyer identity, intent or off-chain refunds.
 
 The [v1.1 litepaper](https://spdgbase.com/SPDGBASE_Litepaper_v1.1.pdf) described a $300,000 soft cap and a $1.5 million hard cap. Both deployed contracts returned a hard cap of 10 million USDC, matching the [V2 page](https://spdgbase.com/presale-v2.html). These limits are separate from amounts received.
+
+
+### Separate historical GemPad pool
+
+The publicly advertised [GemPad pool on Base](https://basescan.org/address/0x46039e6d8bc7fe2fb1e100531bbf5de7425b71a4) is separate from V1 and V2. Three observed contributions totaled **152.714708 USDC**. After the [pool cancellation transaction](https://basescan.org/tx/0xbbdf303f982b782e5bb20a28cc0372c0d9f69a3b0c2344d45b5bec1b34e15d71), three observed refunds returned the matching amounts to the corresponding contributor addresses.
+
+| USDC | Contribution | Matching refund |
+| ---: | --- | --- |
+| 50 | [Receipt](https://basescan.org/tx/0x5bf9a107f09da616c86b4b54246df51e46f16be88eb67a058800e487e283e28a) | [Receipt](https://basescan.org/tx/0x765f778116237d2efe0b76feebf8a2064f4076803a8ec35f602c5d054693ccc6) |
+| 50.15 | [Receipt](https://basescan.org/tx/0x44d244627abec7a5ccbf6d46b593f45c7a8bd69fa5d83c91b4b2edbc6525a120) | [Receipt](https://basescan.org/tx/0xcbba56e901cba987df5a147961d79786de46e68d6b0c18db336530b853f8d179) |
+| 52.564708 | [Receipt](https://basescan.org/tx/0x6cdd128e5b8de90727a2fd691b9517cbcd8b1f4de32742cd8a55d710d870f640) | [Receipt](https://basescan.org/tx/0xe813cd28b9f35c7d59897c09b80f7f2f92879f809615c62ba72598ae4e4dd327) |
+
+These receipts establish the observed GemPad activity only. They do not establish the intent of a participant, a refund of the separate 38 USDC recorded by V2, or any off-chain outcome.
